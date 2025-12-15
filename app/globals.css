@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Emerald / Green Theme */
+    --background: 0 0% 100%;
+    --foreground: 155 42% 18%; /* Dark green text */
+
+    --card: 0 0% 100%;
+    --card-foreground: 155 42% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 155 42% 18%;
+
+    --primary: 155 75% 35%; /* Valid agricultural green */
+    --primary-foreground: 355 100% 97%;
+
+    --secondary: 155 30% 90%; /* Light green secondary */
+    --secondary-foreground: 155 75% 35%;
+
+    --muted: 155 30% 90%;
+    --muted-foreground: 155 10% 40%;
+
+    --accent: 155 30% 90%;
+    --accent-foreground: 155 75% 35%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 155 20% 85%;
+    --input: 155 20% 85%;
+    --ring: 155 75% 35%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 155 45% 5%; /* Very dark green background */
+    --foreground: 155 10% 90%;
+
+    --card: 155 45% 8%;
+    --card-foreground: 155 10% 90%;
+
+    --popover: 155 45% 8%;
+    --popover-foreground: 155 10% 90%;
+
+    --primary: 155 60% 45%;
+    --primary-foreground: 355 100% 97%;
+
+    --secondary: 155 30% 15%;
+    --secondary-foreground: 155 10% 90%;
+
+    --muted: 155 30% 15%;
+    --muted-foreground: 155 20% 60%;
+
+    --accent: 155 30% 15%;
+    --accent-foreground: 155 10% 90%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 155 30% 15%;
+    --input: 155 30% 15%;
+    --ring: 155 60% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
