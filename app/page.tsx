@@ -130,7 +130,7 @@ export default function Home() {
             {/* Footer */}
             <footer className="border-t border-border mt-auto py-6 bg-muted/20">
                 <div className="max-w-7xl mx-auto px-4 text-center text-sm text-muted-foreground">
-                    <p>© 2024 Crop Disease App. Powered by Google Gemini.</p>
+                    <p>&copy; {new Date().getFullYear()} Crop Disease App. Supporting healthy harvests worldwide.</p>
                 </div>
             </footer>
         </main>
